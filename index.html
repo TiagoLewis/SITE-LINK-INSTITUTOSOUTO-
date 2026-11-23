@@ -512,5 +512,29 @@ var bt=document.getElementById('burger'),nav=document.getElementById('nav');
 bt.addEventListener('click',function(){var o=nav.classList.toggle('open');bt.setAttribute('aria-expanded',o?'true':'false');});
 nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');bt.setAttribute('aria-expanded','false');}});
 })();</script>
+<!-- Repassa UTMs / fbclid da URL para os links das paginas de curso -->
+<script>
+(function(){
+  var KEYS=/^(utm_[a-z_]+|fbclid|gclid|ttclid|sck|src|xcod)$/i,K='is_trk',p={};
+  try{p=JSON.parse(sessionStorage.getItem(K)||'{}')}catch(e){}
+  new URLSearchParams(location.search).forEach(function(v,k){if(KEYS.test(k)&&v)p[k]=v});
+  try{sessionStorage.setItem(K,JSON.stringify(p))}catch(e){}
+  if(!Object.keys(p).length)return;
+  function ok(u){var h=u.hostname;return (/(^|\.)institutosouto\.com\.br$/.test(h)&&!/^app\./.test(h))||/(^|\.)hub\.la$/.test(h)}
+  function fix(a){
+    if(!a||!a.href||!/^https?:/.test(a.href))return;
+    try{var u=new URL(a.href);if(!ok(u)||(u.origin===location.origin&&u.pathname===location.pathname))return;
+      for(var k in p){if(!u.searchParams.get(k))u.searchParams.set(k,p[k])}
+      if(a.href!==u.toString())a.href=u.toString();
+    }catch(e){}
+  }
+  function all(){document.querySelectorAll('a[href]').forEach(fix)}
+  ['pointerdown','click','auxclick','contextmenu','focusin'].forEach(function(ev){
+    document.addEventListener(ev,function(e){fix(e.target.closest&&e.target.closest('a[href]'))},true);
+  });
+  if(document.readyState!=='loading')all();else document.addEventListener('DOMContentLoaded',all);
+  window.addEventListener('load',all);
+})();
+</script>
 </body>
 </html>
