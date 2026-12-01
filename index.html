@@ -25,26 +25,25 @@
 #cursos .tabs button{padding:11px 4px;font-size:13.5px;display:flex;align-items:center;justify-content:center}
 #cursos .tabs .tl{display:none}#cursos .tabs .ts{display:inline}
 #cursos .tcount{margin-left:5px;padding:1px 6px;font-size:10.5px}
-.pick-hint{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:0 0 14px;font-size:13px;color:var(--muted);font-weight:600}
+.pick-hint{display:grid;gap:6px;margin:14px 0 14px;font-size:13.5px;color:#c9ccc6;font-weight:600}.pick-hint span{display:flex;align-items:center;gap:8px}
 .pick-hint b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;font-size:11px;color:#1a1407;background:linear-gradient(135deg,#f6dc92,#e2b553 50%,#b47a22)}
-.pick-hint b:nth-of-type(2){margin-left:6px}
 .pick{display:grid;gap:10px}
-.pk{display:grid;grid-template-columns:104px 1fr auto;align-items:center;gap:12px;padding:10px;border-radius:16px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;-webkit-tap-highlight-color:transparent;transition:transform .15s,border-color .2s}
+.pk{display:grid;grid-template-columns:96px 1fr auto;align-items:center;gap:11px;padding:10px 10px 10px 10px;min-height:76px;border-radius:16px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;-webkit-tap-highlight-color:transparent;transition:transform .15s,border-color .2s}
 .pk:active{transform:scale(.985);border-color:var(--accent)}
 .pk.hot{border-color:rgba(226,181,83,.55);box-shadow:0 0 28px -14px rgba(226,181,83,.6)}
 .pk-th{position:relative;display:block;aspect-ratio:1656/793;border-radius:10px;overflow:hidden;background:#0c0e0e}
 .pk-th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .pk-b{display:grid;gap:2px;min-width:0}
-.pk-b b{font-size:15.5px;font-weight:800;line-height:1.2}
-.pk-b small{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.pk-b b{font-size:15px;font-weight:800;line-height:1.2}
+.pk-b small{display:none;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .pk-st{justify-self:start;margin-top:4px;font-style:normal;font-size:10.5px;font-weight:800;padding:2px 8px;border-radius:999px;color:#f6dc92;background:rgba(226,181,83,.12);border:1px solid rgba(226,181,83,.3);white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
 .pk-st.on{color:#fff;background:linear-gradient(90deg,#b0000f,#e3001b 50%,#ff2a2a);border-color:transparent}
-.pk-go{display:inline-flex;align-items:center;gap:4px;padding:9px 11px;border-radius:999px;font-size:12.5px;font-weight:800;color:#1a1407;background:linear-gradient(135deg,#f6dc92,#e2b553 50%,#b47a22)}
+.pk-go{display:inline-flex;align-items:center;gap:4px;padding:8px 10px;border-radius:999px;font-size:12.5px;font-weight:800;color:#1a1407;background:linear-gradient(135deg,#f6dc92,#e2b553 50%,#b47a22)}
 .pk-go svg{width:13px;height:13px}
 #cursos .feat,#cursos .courses{display:none!important}
 #cursos .all-courses{margin-top:18px}
 }
-@media (max-width:370px){.pk{grid-template-columns:84px 1fr auto;gap:10px}.pk-go{padding:9px}.pk-go{font-size:0;gap:0}.pk-go svg{width:15px;height:15px}}
+@media (max-width:350px){.pk{grid-template-columns:78px 1fr auto;gap:9px}.pk-go{padding:9px;font-size:0;gap:0}.pk-go svg{width:15px;height:15px}}
 </style>
 </head>
 <body>
@@ -149,7 +148,7 @@
       <button role="tab" aria-selected="false" data-tab="pm" id="tab-pm"><span class="tl">Polícia Militar</span><span class="ts">Polícia Militar</span><i class="tcount" data-c="pm"></i></button>
       </div>
     </div>
-    <p class="pick-hint"><b>1</b>Filtre pelo tipo de concurso <b>2</b>Toque no seu concurso para entrar</p>
+    <div class="pick-hint"><span><b>1</b>Filtre pelo tipo de concurso</span><span><b>2</b>Toque no seu concurso para entrar</span></div>
     <div class="pick" id="picker" aria-label="Escolha o seu concurso"></div>
     <a class="feat feat-blue" id="featPmerj" href="https://preparatoriopmerj.institutosouto.com.br/" target="_blank" rel="noopener">
       <div class="feat-img"><img src="img/pmerj-feat.webp" alt="Prof. Ismael Souto com colete tático em frente ao brasão da PMERJ" width="1100" height="909" loading="lazy" decoding="async"><span class="cbadge">Mais vendido</span></div>
