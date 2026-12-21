@@ -44,6 +44,67 @@
 #cursos .all-courses{margin-top:18px}
 }
 @media (max-width:350px){.pk{grid-template-columns:78px 1fr auto;gap:9px}.pk-go{padding:9px;font-size:0;gap:0}.pk-go svg{width:15px;height:15px}}
+
+/* === Adicoes: estrutura do Ismael === */
+.pk-price i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.04em;-webkit-text-fill-color:var(--muted);color:var(--muted)}
+.meta-r{display:flex;align-items:center;gap:14px;flex:none}
+.meta-price{display:grid;text-align:right;font-family:var(--f-display);font-weight:800;font-size:19px;line-height:1.05;color:var(--ink)}
+.meta-price small{font-family:var(--f);font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.pk-price{display:block;font-size:14px;margin-top:2px;font-weight:800;background-image:linear-gradient(to left,#f6dc92,#e2b553 45%,#b47a22);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.feat-price{display:grid;gap:2px;margin:4px 0 2px}
+.feat-price small{font-size:12px;font-weight:600;color:var(--muted)}
+.feat-price b{font-family:var(--f-display);font-size:clamp(32px,3.4vw,42px);font-weight:800;line-height:1;letter-spacing:-.02em}
+.mats-band{padding-top:0}
+.mtabs{display:flex;flex-wrap:wrap;gap:8px;margin:-14px 0 24px}
+.mtabs button{font:inherit;font-size:14px;font-weight:700;padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer;transition:color .2s,border-color .2s,background .2s}
+.mtabs button:hover{color:var(--ink);border-color:#3a4141}
+.mtabs button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.mats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.mat{display:flex;flex-direction:column;gap:10px;padding:20px;border-radius:16px;background:var(--surface);border:1px solid var(--line);transition:transform .3s,border-color .3s}
+.mat:hover{transform:translateY(-3px);border-color:#5a4a22}
+.mat-t{display:flex;justify-content:space-between;gap:8px;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.mat-t span:first-child{background-image:linear-gradient(to left,#f6dc92,#e2b553 45%,#b47a22);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.mat-t span:last-child{color:var(--muted)}
+.mat b{font-size:16px;line-height:1.3;font-weight:700}
+.mat-p{margin-top:auto;padding-top:6px;font-family:var(--f-display);font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.mat-p.q{font-size:18px;color:var(--muted)}
+.mat .btn{padding:12px 18px;font-size:14px;width:100%}
+.mats-empty{grid-column:1/-1;color:var(--muted);padding:24px 0}
+.vip-band{padding-top:0}
+.vip{position:relative;display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(26px,4vw,48px);border-radius:24px;background:radial-gradient(120% 140% at 100% 0%,rgba(226,181,83,.14),transparent 55%),var(--surface)}
+.vip::before{content:"";position:absolute;inset:0;border-radius:24px;padding:1px;background:linear-gradient(120deg,#f6dc92,#b47a22 40%,#232828 70%,#e2b553);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.vip-copy{display:grid;gap:14px}
+.vip-copy h2{font-size:clamp(32px,4.4vw,54px)}
+.vip-copy p{color:#c9ccc6;max-width:52ch}
+.vip-price{position:relative;display:grid;gap:6px;justify-items:start;padding:24px;border-radius:18px;background:var(--bg);border:1px solid var(--line)}
+.vip-price s{color:var(--muted);font-size:14px}
+.vip-price b{font-family:var(--f-display);font-size:clamp(48px,5vw,64px);font-weight:800;line-height:1;letter-spacing:-.03em;background-image:linear-gradient(to left,#f6dc92,#e2b553 45%,#b47a22);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.vip-price small{color:var(--muted);font-size:12.5px;margin-bottom:8px}
+.vip-price .btn{width:100%}
+.how-band{border-top:1px solid var(--line)}
+.how{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.how li{padding:24px;border-radius:16px;background:var(--surface);border:1px solid var(--line);display:grid;gap:10px;align-content:start}
+.how span{font-family:var(--f-display);font-size:34px;font-weight:800;line-height:1;background-image:linear-gradient(to left,#f6dc92,#e2b553 45%,#b47a22);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.how p{margin:0;color:#c9ccc6;font-size:15.5px;line-height:1.55}
+.how b{color:var(--ink)}
+.help{margin-top:18px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;padding:20px 24px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.help p{margin:0;color:#c9ccc6}
+.help b{color:var(--ink)}
+.help-wa{background:var(--wa);color:#05210f}
+.help-wa:hover{background:#3be07c}
+.help-wa svg{width:20px;height:20px}
+.search{position:relative}
+.sres{position:absolute;top:calc(100% + 8px);right:0;width:min(380px,92vw);max-height:60vh;overflow:auto;z-index:80;background:var(--raise);border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:0 24px 60px -20px #000;text-align:left}
+.sres[hidden]{display:none}
+.sres a{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 12px;border-radius:10px;font-size:14px;font-weight:600;color:var(--ink)}
+.sres a:hover,.sres a:focus{background:var(--surface);outline:0}
+.sres a small{display:block;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;font-weight:700}
+.sres a em{font-style:normal;font-weight:800;white-space:nowrap;color:var(--accent)}
+.sres p{margin:0;padding:12px;color:var(--muted);font-size:13.5px}
+@media (min-width:861px){.about-facts{grid-template-columns:repeat(2,1fr)!important}}
+@media (max-width:1080px){.mats{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:860px){.mats{grid-template-columns:repeat(2,1fr)}.vip{grid-template-columns:1fr}.how{grid-template-columns:1fr}.vip-price{justify-items:stretch}}
+@media (max-width:520px){.mats{grid-template-columns:1fr}.mtabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px}.mtabs::-webkit-scrollbar{display:none}.mtabs button{white-space:nowrap}.help .btn{width:100%}.meta-price{font-size:16px}}
 </style>
 </head>
 <body>
@@ -58,7 +119,7 @@
 
 <div class="texture" aria-hidden="true"></div>
 
-<div class="promo" aria-label="Últimos dias da promoção de Black Friday · Turmas 2026 abertas · Guarda Municipal e Polícia Militar · Acesso imediato à plataforma"><div class="promo-track" aria-hidden="true"><span class="pi"><b class="pi-bf">Últimos dias da promoção de Black Friday</b><i>◆</i><b>Turmas 2026 abertas</b><i>◆</i>Guarda Municipal e Polícia Militar<i>◆</i><b>Acesso imediato</b> à plataforma<i>◆</i>Do edital à farda<i>◆</i></span><span class="pi"><b class="pi-bf">Últimos dias da promoção de Black Friday</b><i>◆</i><b>Turmas 2026 abertas</b><i>◆</i>Guarda Municipal e Polícia Militar<i>◆</i><b>Acesso imediato</b> à plataforma<i>◆</i>Do edital à farda<i>◆</i></span><span class="pi"><b class="pi-bf">Últimos dias da promoção de Black Friday</b><i>◆</i><b>Turmas 2026 abertas</b><i>◆</i>Guarda Municipal e Polícia Militar<i>◆</i><b>Acesso imediato</b> à plataforma<i>◆</i>Do edital à farda<i>◆</i></span><span class="pi"><b class="pi-bf">Últimos dias da promoção de Black Friday</b><i>◆</i><b>Turmas 2026 abertas</b><i>◆</i>Guarda Municipal e Polícia Militar<i>◆</i><b>Acesso imediato</b> à plataforma<i>◆</i>Do edital à farda<i>◆</i></span></div></div>
+<div class="promo" aria-label="Últimos dias da promoção de Black Friday · Turmas 2027 abertas · Guarda Municipal e Polícia Militar · Acesso imediato à plataforma"><div class="promo-track" aria-hidden="true"><span class="pi"><b class="pi-bf">Últimos dias da promoção de Black Friday</b><i>◆</i><b>Turmas 2027 abertas</b><i>◆</i>Guarda Municipal e Polícia Militar<i>◆</i><b>Acesso imediato</b> à plataforma<i>◆</i>Do edital à farda<i>◆</i></span><span class="pi"><b class="pi-bf">Últimos dias da promoção de Black Friday</b><i>◆</i><b>Turmas 2027 abertas</b><i>◆</i>Guarda Municipal e Polícia Militar<i>◆</i><b>Acesso imediato</b> à plataforma<i>◆</i>Do edital à farda<i>◆</i></span><span class="pi"><b class="pi-bf">Últimos dias da promoção de Black Friday</b><i>◆</i><b>Turmas 2027 abertas</b><i>◆</i>Guarda Municipal e Polícia Militar<i>◆</i><b>Acesso imediato</b> à plataforma<i>◆</i>Do edital à farda<i>◆</i></span><span class="pi"><b class="pi-bf">Últimos dias da promoção de Black Friday</b><i>◆</i><b>Turmas 2027 abertas</b><i>◆</i>Guarda Municipal e Polícia Militar<i>◆</i><b>Acesso imediato</b> à plataforma<i>◆</i>Do edital à farda<i>◆</i></span></div></div>
 
 <header class="top">
   <div class="wrap">
@@ -68,12 +129,12 @@
       <a href="#diferencial">Nosso Diferencial</a>
       <a class="new" href="#oferta">Novidades</a>
       <a href="#cursos">Cursos</a>
-      <a href="#cursos">Apostilas</a>
+      <a href="#materiais">Materiais</a>
       <a href="#plataforma">Plataforma</a>
       <a href="#professores">Professores</a>
       <a href="#blog">Blog</a>
     </nav>
-    <label class="search" for="busca"><input id="busca" type="search" placeholder="Buscar curso ou apostila" aria-label="Buscar curso ou apostila"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></label>
+    <label class="search" for="busca"><input id="busca" type="search" placeholder="Buscar curso ou apostila" aria-label="Buscar curso ou apostila" autocomplete="off" aria-controls="buscaRes"><div class="sres" id="buscaRes" role="listbox" hidden></div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></label>
     <a class="members" href="https://app.institutosouto.com.br/" target="_blank" rel="noopener" aria-label="Área do Aluno"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6.5 18.5c1.3-2 3.2-3 5.5-3s4.2 1 5.5 3" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Área do Aluno</span></a>
     <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
   </div>
@@ -81,12 +142,12 @@
 
 <main id="inicio">
 
-<section class="hero" aria-label="Preparatório Instituto Souto 2026">
+<section class="hero" aria-label="Preparatório Instituto Souto 2027">
   <figure class="hero-photo hero-media" style="margin:0" aria-hidden="true"><video id="heroVid" poster="img/hero-poster.webp" data-poster-m="img/hero-poster-m.webp" muted loop playsinline preload="none" data-hd="video/hero-hd.mp4" data-sd="video/hero.mp4"></video></figure>
   <div class="wrap">
     <div class="hero-inner">
       <span class="kicker hero-tag">Preparatório · Segurança Pública RJ</span>
-      <h1 class="h1-long">Preparatório <span class="y">Instituto Souto 2026.</span><small>Do edital à farda: aulas direto ao ponto, questões no estilo da banca e acompanhamento de perto para quem vai prestar Guarda Municipal ou Polícia Militar.</small></h1>
+      <h1 class="h1-long">Preparatório <span class="y">Instituto Souto 2027.</span><small>Do edital à farda: aulas direto ao ponto, questões no estilo da banca e acompanhamento de perto para quem vai prestar Guarda Municipal ou Polícia Militar.</small></h1>
       <div class="hero-ctas"><a class="gbtn" href="#cursos"><span class="blob1" aria-hidden="true"></span><span class="blob2" aria-hidden="true"></span><span class="inner"><span>Ver cursos</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a><a class="gbtn-ghost" href="#formaturas">Ver aprovados</a></div>
       <a class="insta" href="https://www.instagram.com/profismaelsouto/" target="_blank" rel="noopener"><span class="av"><img loading="lazy" decoding="async" src="img/insta.webp" alt="" width="120" height="120"></span><span><b>@profismaelsouto</b><small>Ismael Souto · Carreiras Policiais</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a>
     </div>
@@ -102,7 +163,7 @@
         <a class="btn btn-gold" href="https://angradosreis.institutosouto.com.br/" target="_blank" rel="noopener">Garantir com desconto de Black <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="ob-slide" aria-hidden="true">
-        <div class="ob-text"><span class="kicker ob-tag">Mais vendido · Turma 2026</span><h3>Preparatório PMERJ: <em>matrículas abertas.</em></h3><p>O curso mais procurado do Instituto Souto. Edital de Soldado completo, do zero à farda.</p></div>
+        <div class="ob-text"><span class="kicker ob-tag">Mais vendido · Turma 2027</span><h3>Preparatório PMERJ: <em>matrículas abertas.</em></h3><p>O curso mais procurado do Instituto Souto. Edital de Soldado completo, do zero à farda.</p></div>
         <a class="btn btn-gold" href="https://preparatoriopmerj.institutosouto.com.br/" target="_blank" rel="noopener" tabindex="-1">Garantir vaga na PMERJ <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="ob-slide" aria-hidden="true">
@@ -118,7 +179,7 @@
         <a class="btn btn-gold" href="https://preparatoriopmerj.institutosouto.com.br/" target="_blank" rel="noopener" tabindex="-1">Quero entrar na turma PMERJ <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="ob-slide" aria-hidden="true">
-        <div class="ob-text"><span class="kicker ob-tag">Turmas 2026</span><h3>Inscrições <em>abertas.</em></h3><p>Guarda Municipal e Polícia Militar com acesso imediato à plataforma, no computador e no celular.</p></div>
+        <div class="ob-text"><span class="kicker ob-tag">Turmas 2027</span><h3>Inscrições <em>abertas.</em></h3><p>Guarda Municipal e Polícia Militar com acesso imediato à plataforma, no computador e no celular.</p></div>
         <a class="btn btn-gold" href="#cursos" tabindex="-1">Escolher meu curso <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
@@ -153,10 +214,11 @@
     <a class="feat feat-blue" id="featPmerj" href="https://preparatoriopmerj.institutosouto.com.br/" target="_blank" rel="noopener">
       <div class="feat-img"><img src="img/pmerj-feat.webp?v=2" alt="Brasão da PMERJ sobre fundo azul" width="1100" height="909" loading="lazy" decoding="async"><span class="cbadge">Mais vendido</span></div>
       <div class="feat-body">
-        <span class="kicker">O mais procurado de 2026</span>
+        <span class="kicker">O mais procurado do Instituto</span>
         <h3>Preparatório <em>PMERJ.</em></h3>
         <p>O curso que mais aprova no Instituto Souto: conteúdo completo do edital de Soldado, questões no estilo da banca, mentoria de estudos e acompanhamento até a farda.</p>
         <ul class="feat-list"><li>Aulas de todas as matérias do edital</li><li>Banco de questões comentadas</li><li>Mentoria de estudos com o Prof. Ismael Souto</li></ul>
+        <div class="feat-price"><small>12x no cartão ou à vista</small><b>R$ 397</b></div>
         <span class="btn btn-gold feat-cta">Quero minha vaga na PMERJ <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
       </div>
     </a>
@@ -167,11 +229,49 @@
         <h3>GCM <em>Angra dos Reis.</em></h3>
         <p>O edital da Guarda Civil Municipal de Angra foi publicado em 18/11. Comece agora e chegue na prova na frente: preparatório completo, montado em cima do edital e do que a banca cobra.</p>
         <ul class="feat-list"><li>Aulas de todas as matérias do edital</li><li>Legislação municipal e Estatuto das Guardas</li><li>Mentoria de estudos com o Prof. Ismael Souto</li></ul>
+        <div class="feat-price"><small>12x no cartão ou à vista</small><b>R$ 297</b></div>
         <span class="btn btn-gold feat-cta">Garantir com desconto de Black <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
       </div>
     </a>
     <div class="courses" id="courses"></div>
     <div class="all-courses"><a class="btn btn-line" href="https://institutosouto.com.br/link-uteis-3" target="_blank" rel="noopener">Ver todas as turmas <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
+<section class="band mats-band" id="materiais">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Materiais de estudo · compra direta</span>
+      <h2>Comece pelo <em>material.</em></h2>
+      <p>Sem orçamento para o curso agora? Comece pela apostila, pelo resumo ou pelos simulados do seu concurso. Acesso na hora.</p>
+    </div>
+    <div class="mtabs" role="group" aria-label="Filtrar materiais por tipo" id="mtabs">
+      <button type="button" data-t="todos" aria-pressed="true">Todos</button>
+      <button type="button" data-t="ap" aria-pressed="false">Apostilas</button>
+      <button type="button" data-t="rt" aria-pressed="false">Resumos Táticos</button>
+      <button type="button" data-t="si" aria-pressed="false">Simulados</button>
+      <button type="button" data-t="mq" aria-pressed="false">Máquina de Questões</button>
+    </div>
+    <div class="mats" id="mats"></div>
+  </div>
+</section>
+
+<section class="band vip-band" id="assinatura">
+  <div class="wrap">
+    <div class="vip">
+      <div class="vip-copy">
+        <span class="kicker">Assinatura Premium Anual</span>
+        <h2>Todos os cursos <em>por 1 ano.</em></h2>
+        <p>Estude para o concurso de agora e para os próximos sem pagar de novo a cada edital: Guardas Municipais e Polícia Militar no mesmo acesso.</p>
+        <ul class="feat-list"><li>Todos os preparatórios de GM e PM</li><li>Novos cursos lançados durante o ano</li><li>Plataforma no computador e no celular</li></ul>
+      </div>
+      <div class="vip-price">
+        <s>De R$ 3.970,00</s>
+        <b>R$ 997</b>
+        <small>à vista ou parcelado no cartão</small>
+        <a class="btn btn-gold" href="https://assinaturapremium.institutosouto.com.br/" target="_blank" rel="noopener">Conhecer a assinatura <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -314,7 +414,26 @@
         <li><b>+3 mil</b><span>alunos impactados</span></li>
         <li><b>Oficial e Soldado</b><span>aprovado na Polícia Militar</span></li>
         <li><b>Sargento</b><span>aprovado na Aeronáutica</span></li>
+        <li><b>197 alunos</b><span>aprovados na GM Niterói</span></li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band how-band" id="como-comprar">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Passo a passo</span>
+      <h2>Como funciona <em>a compra.</em></h2>
+    </div>
+    <ol class="how">
+      <li><span>01</span><p><b>Escolha o seu concurso</b> nos cursos acima e clique para conhecer o preparatório.</p></li>
+      <li><span>02</span><p><b>Veja tudo o que está incluso</b> na página do curso e garanta sua vaga por Pix ou cartão em até 12x.</p></li>
+      <li><span>03</span><p><b>Receba o acesso no e-mail</b> e comece a estudar no mesmo dia.</p></li>
+    </ol>
+    <div class="help">
+      <p>Ficou com dúvida sobre qual curso escolher? <b>A Rebeca, da nossa equipe, te ajuda agora.</b></p>
+      <a class="btn help-wa" href="https://wa.me/5521967592745?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20ajuda%20para%20escolher%20meu%20curso" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Falar com a Rebeca no WhatsApp</a>
     </div>
   </div>
 </section>
@@ -377,13 +496,15 @@ laurel+body+
 }
 var U='https://institutosouto.com.br/',IMGB=U+'wp-content/webp-express/webp-images/uploads/2026/';
 var cursos=[
-{k:'pmerj',st:'Mais vendido',g:'pm',t1:'Preparatório',t2:'PMERJ',t3:'Soldado PMERJ 2026',tag:'Polícia Militar',badge:'Mais vendido',url:'https://preparatoriopmerj.institutosouto.com.br/',local:'img/pmerj-card.webp'},
-{k:'angra',st:'Edital publicado',g:'gm',t1:'GCM',t2:'Angra dos Reis',t3:'Preparatório Guarda Municipal',tag:'Guarda Municipal',badge:'Últimos dias da promoção de Black Friday',url:'https://angradosreis.institutosouto.com.br/',local:'img/angra-card.webp',banner:true},
-{k:'sg',st:'Prova em 31/01',preco:'',g:'gm',t1:'GM',t2:'São Gonçalo',t3:'Preparatório Guarda Municipal',tag:'Guarda Municipal',url:'https://gmsaogoncalo.institutosouto.com.br/',img:IMGB+'09/TJSP-1080-POR-1080-Oficial-de-justica.png.webp'},
-{k:'mar',st:'Edital confirmado',preco:'',g:'gm',t1:'GM',t2:'Maricá',t3:'Preparatório Guarda Municipal',tag:'Guarda Municipal',url:'https://gmmarica.institutosouto.com.br/',img:IMGB+'09/ChatGPT-Image-Sep-8-2026-11_54_34-AM-1.png.webp'},
-{k:'qmd',st:'Banca contratada',preco:'',g:'gm',t1:'GM',t2:'Queimados',t3:'Preparatório Guarda Municipal',tag:'Guarda Municipal',url:'https://gmqueimados.institutosouto.com.br/',img:IMGB+'09/ChatGPT-Image-Sep-4-2026-11_19_35-AM.png.webp'},
-{k:'pmes',st:'Edital publicado',preco:'',g:'pm',t1:'Soldado',t2:'PMES',t3:'Edital publicado',tag:'Polícia Militar',url:U+'policia-militar-do-espirito-santo-editalpublicado/',img:IMGB+'05/BANNER-PMES-2-1.png.webp'},
-{k:'pmsp',st:'Edital publicado',preco:'',g:'pm',t1:'Soldado',t2:'PMSP',t3:'Polícia Militar de São Paulo',tag:'Polícia Militar',url:'https://preparatoriopmesp.institutosouto.com.br/',img:IMGB+'05/BANNER-PMES-1.png.webp'},
+{k:'pmerj',st:'Mais vendido',g:'pm',t1:'Preparatório',t2:'PMERJ',t3:'Soldado PMERJ 2027',tag:'Polícia Militar',badge:'Mais vendido',preco:'397',url:'https://preparatoriopmerj.institutosouto.com.br/',local:'img/pmerj-card.webp'},
+{k:'cfo',st:'Oficial PMERJ',preco:'497',g:'pm',t1:'Mentoria',t2:'CFO PMERJ',t3:'Oficial da Polícia Militar',tag:'Polícia Militar',url:'https://pay.hubla.com.br/ofva3gX7NXOFaYF3FwJ8',local:'img/pmerj-card.webp'},
+{k:'angra',st:'Edital publicado',g:'gm',t1:'GCM',t2:'Angra dos Reis',t3:'Preparatório Guarda Municipal',tag:'Guarda Municipal',badge:'Últimos dias da promoção de Black Friday',preco:'297',url:'https://angradosreis.institutosouto.com.br/',local:'img/angra-card.webp',banner:true},
+{k:'intang',st:'Reta final',preco:'297',g:'gm',t1:'Intensivão',t2:'GCM Angra',t3:'Reta final até a prova',tag:'Guarda Municipal',url:'https://intensivaoangra.institutosouto.com.br/',local:'img/angra-feat.webp'},
+{k:'sg',st:'Prova em 31/01',preco:'297',g:'gm',t1:'GM',t2:'São Gonçalo',t3:'Preparatório Guarda Municipal',tag:'Guarda Municipal',url:'https://gmsaogoncalo.institutosouto.com.br/',img:IMGB+'09/TJSP-1080-POR-1080-Oficial-de-justica.png.webp'},
+{k:'mar',st:'Edital confirmado',preco:'297',g:'gm',t1:'GM',t2:'Maricá',t3:'Preparatório Guarda Municipal',tag:'Guarda Municipal',url:'https://gmmarica.institutosouto.com.br/',img:IMGB+'09/ChatGPT-Image-Sep-8-2026-11_54_34-AM-1.png.webp'},
+{k:'qmd',st:'Banca contratada',preco:'297',g:'gm',t1:'GM',t2:'Queimados',t3:'Preparatório Guarda Municipal',tag:'Guarda Municipal',url:'https://gmqueimados.institutosouto.com.br/',img:IMGB+'09/ChatGPT-Image-Sep-4-2026-11_19_35-AM.png.webp'},
+{k:'pmes',st:'Edital publicado',preco:'',g:'pm',t1:'Soldado',t2:'PMES',t3:'Edital publicado',tag:'Polícia Militar',url:'https://preparatoriopmes.institutosouto.com.br/',img:IMGB+'05/BANNER-PMES-2-1.png.webp'},
+{k:'pmsp',st:'Edital publicado',preco:'297',g:'pm',t1:'Soldado',t2:'PMSP',t3:'Polícia Militar de São Paulo',tag:'Polícia Militar',url:'https://preparatoriopmesp.institutosouto.com.br/',img:IMGB+'05/BANNER-PMES-1.png.webp'},
 {k:'mais',preco:'',g:'pm',t1:'Mais',t2:'preparatórios',t3:'Veja todas as turmas',tag:'Instituto Souto',url:U+'link-uteis-3',img:IMGB+'07/ChatGPT-Image-Jul-14-2026-07_58_57-PM.png.webp'}
 ];
 function cover(x){var c=CR[x.k]||{f:'#1b2a48'};
@@ -397,22 +518,24 @@ function thumbSrc(x){return x.local?x.local:x.img.replace(/\.png\.webp$/,'-768x3
 function renderPicker(g){var P=document.getElementById('picker');if(!P)return;
 var L=cursos.filter(function(x){return x.k!=='mais'&&(g==='todos'||x.g===g);});
 P.innerHTML=L.map(function(x){var hot=(x.k==='pmerj'||x.k==='angra');
-return '<a class="pk'+(hot?' hot':'')+'" href="'+x.url+'" target="_blank" rel="noopener"><span class="pk-th"><img src="'+thumbSrc(x)+'"'+(x.img?' data-alt="'+x.img+'" onerror="if(this.dataset.alt){this.src=this.dataset.alt;this.removeAttribute(\'data-alt\')}"':'')+' alt="" width="768" height="368" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="pk-b"><b>'+x.t1+' '+x.t2+'</b><small>'+x.tag+'</small>'+(x.st?'<em class="pk-st'+(hot?' on':'')+'">'+x.st+'</em>':'')+'</span><span class="pk-go">Entrar<svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>';}).join('');}
+return '<a class="pk'+(hot?' hot':'')+'" href="'+x.url+'" target="_blank" rel="noopener"><span class="pk-th"><img src="'+thumbSrc(x)+'"'+(x.img?' data-alt="'+x.img+'" onerror="if(this.dataset.alt){this.src=this.dataset.alt;this.removeAttribute(\'data-alt\')}"':'')+' alt="" width="768" height="368" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="pk-b"><b>'+x.t1+' '+x.t2+'</b><small>'+x.tag+'</small>'+(x.preco?'<strong class="pk-price">R$ '+x.preco+' <i>12x ou à vista</i></strong>':'')+(x.st?'<em class="pk-st'+(hot?' on':'')+'">'+x.st+'</em>':'')+'</span><span class="pk-go">Entrar<svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>';}).join('');}
 (function(){var n={todos:0,gm:0,pm:0};cursos.forEach(function(x){if(x.k==='mais')return;n.todos++;n[x.g]++;});document.querySelectorAll('.tcount').forEach(function(e){e.textContent=n[e.dataset.c];});})();
 function renderCourses(g){
 var list=cursos.filter(function(x){return x.k!=='pmerj'&&x.k!=='angra'&&x.k!=='mais'&&(g==='todos'||x.g===g);});
 var F=document.getElementById('featPmerj');if(F)F.hidden=(g==='gm');var FA=document.getElementById('featAngra');if(FA)FA.hidden=(g==='pm');
 renderPicker(g);
-C.innerHTML=list.map(function(x){return '<a class="course" href="'+x.url+'" target="_blank" rel="noopener">'+cover(x)+'<div class="meta"><div class="meta-l"><span><b>'+x.t1+' '+x.t2+'</b><small>'+x.tag+'</small></span></div><span class="meta-go">Ver curso ↗︎</span></div></a>';}).join('');
+C.innerHTML=list.map(function(x){return '<a class="course" href="'+x.url+'" target="_blank" rel="noopener">'+cover(x)+'<div class="meta"><div class="meta-l"><span><b>'+x.t1+' '+x.t2+'</b><small>'+x.tag+'</small></span></div><span class="meta-r">'+(x.preco?'<span class="meta-price"><small>12x ou à vista</small>R$ '+x.preco+'</span>':'')+'<span class="meta-go">Ver curso ↗︎</span></span></div></a>';}).join('');
 }
 setTimeout(function(){renderCourses('todos');},0);
 document.querySelectorAll('.tabs button').forEach(function(b){
 b.addEventListener('click',function(){
 document.querySelectorAll('.tabs button').forEach(function(o){o.setAttribute('aria-selected',o===b?'true':'false');});
 renderCourses(b.dataset.tab);
+if(window.__matsGroup)window.__matsGroup(b.dataset.tab);
 });
 });
-var all=cursos;
+window.__cursos=cursos;
+var all=cursos.concat([{k:'vip',t1:'Assinatura',t2:'Premium Anual',badge:'Todos os cursos',preco:'997',url:'https://assinaturapremium.institutosouto.com.br/'}]);
 function mini(x,hid){return '<a class="mini" href="'+x.url+'" target="_blank" rel="noopener"'+(hid?' aria-hidden="true" tabindex="-1"':'')+'>'+(x.badge?'<em class="mbadge'+(x.badge==='Novo'||x.badge==='Últimos dias da promoção de Black Friday'?' new':'')+'">'+x.badge+'</em>':'')+'<b>'+x.t1+' '+x.t2+'</b><strong>'+(x.preco?'R$ '+x.preco:'Ver valor ↗︎')+'</strong></a>';}
 var mh=all.map(function(x){return mini(x,false);}).join(''),mh2=all.map(function(x){return mini(x,true);}).join('');
 document.getElementById('minis').innerHTML=mh+mh2;
@@ -572,6 +695,48 @@ nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classLis
   });
   if(document.readyState!=='loading')all();else document.addEventListener('DOMContentLoaded',all);
   window.addEventListener('load',all);
+})();
+</script>
+<script>
+(function(){
+var H='https://pay.hubla.com.br/';
+var MATS=[
+{g:'pm',t:'ap',tipo:'Apostila',c:'PMERJ',nome:'Apostila Soldado PMERJ · Direto ao Ponto',preco:'R$ 49,90',url:H+'8SFiHtOq8D5V2GuVe6Wn'},
+{g:'pm',t:'rt',tipo:'Resumo Tático',c:'PMERJ',nome:'Resumo Tático Soldado PMERJ',preco:'R$ 67,00',url:H+'JnpsTOmqOk0vgxzeflRp'},
+{g:'pm',t:'mq',tipo:'Máquina de Questões',c:'PMERJ',nome:'Máquina de Questões PMERJ',preco:'R$ 79,00',url:H+'L5YqjcrUUc0ORnv6G5mK'},
+{g:'gm',t:'ap',tipo:'Apostila',c:'Angra',nome:'Apostila GM Angra dos Reis · Direto ao Ponto',preco:'R$ 49,90',url:'https://ap.angra.institutosouto.com.br/'},
+{g:'gm',t:'rt',tipo:'Resumo Tático',c:'Angra',nome:'Resumo Tático GM Angra dos Reis',preco:'R$ 79,90',url:H+'oFo8waqsgSZJXK8eAflV'},
+{g:'gm',t:'si',tipo:'Simulados',c:'Angra',nome:'Simulados GM Angra dos Reis · Pós-edital',preco:'R$ 49,90',url:H+'FWbXVRa29oWwuzLwQvqN'},
+{g:'gm',t:'mq',tipo:'Máquina de Questões',c:'Angra',nome:'Máquina de Questões GCM Angra dos Reis',preco:'R$ 49,90',url:H+'C27vEHI04ukEwyWCp3tO'},
+{g:'gm',t:'ap',tipo:'Apostila',c:'São Gonçalo',nome:'Apostila GM São Gonçalo · Direto ao Ponto',preco:'R$ 49,90',url:'https://apostila.saogoncalo.institutosouto.com.br/'},
+{g:'gm',t:'rt',tipo:'Resumo Tático',c:'São Gonçalo',nome:'Resumo Tático GM São Gonçalo',preco:'',url:H+'WiNY41dVlobsZOYuq14q'},
+{g:'gm',t:'si',tipo:'Simulados',c:'São Gonçalo',nome:'Simulados GM São Gonçalo · Pós-edital',preco:'R$ 49,90',url:H+'bgGtvAQevk20EQsxxveb'},
+{g:'gm',t:'ap',tipo:'Apostila',c:'Maricá',nome:'Apostila GM Maricá · Direto ao Ponto',preco:'',url:H+'WSVcswSOGLxJFB4hk94C'},
+{g:'gm',t:'rt',tipo:'Resumo Tático',c:'Maricá',nome:'Resumo Tático GM Maricá',preco:'R$ 79,90',url:H+'8FRbPeBv1onS3s2uBFM9'}
+];
+var st={g:'todos',t:'todos'},box=document.getElementById('mats');
+function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function draw(){
+var L=MATS.filter(function(m){return (st.g==='todos'||m.g===st.g)&&(st.t==='todos'||m.t===st.t);});
+box.innerHTML=L.length?L.map(function(m){var hub=m.url.indexOf('pay.hubla')>-1;
+return '<article class="mat"><div class="mat-t"><span>'+m.tipo+'</span><span>'+m.c+'</span></div><b>'+esc(m.nome)+'</b>'+(m.preco?'<span class="mat-p">'+m.preco+'</span>':'<span class="mat-p q">Ver valor</span>')+'<a class="btn btn-gold" href="'+m.url+'" target="_blank" rel="noopener">'+(hub?'Comprar agora':'Ver e comprar')+' <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></article>';}).join(''):'<p class="mats-empty">Ainda não temos esse material para este concurso. Veja os outros tipos acima.</p>';}
+document.querySelectorAll('#mtabs button').forEach(function(b){b.addEventListener('click',function(){st.t=b.dataset.t;document.querySelectorAll('#mtabs button').forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false');});draw();});});
+window.__matsGroup=function(g){st.g=g;draw();};
+draw();
+/* busca */
+var inp=document.getElementById('busca'),res=document.getElementById('buscaRes');
+if(!inp||!res)return;
+function norm(x){return String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+function idx(){var C=(window.__cursos||[]).filter(function(c){return c.k!=='mais';}).map(function(c){return {n:c.t1+' '+c.t2,s:c.tag,p:c.preco?'R$ '+c.preco:'',u:c.url};});
+C.push({n:'Assinatura Premium Anual',s:'Todos os cursos por 1 ano',p:'R$ 997',u:'#assinatura'});
+return C.concat(MATS.map(function(m){return {n:m.nome,s:m.tipo,p:m.preco,u:m.url};}));}
+function show(){var q=norm(inp.value.trim());if(q.length<2){res.hidden=true;return;}
+var w=q.split(/\s+/),R=idx().filter(function(x){var h=norm(x.n+' '+x.s);return w.every(function(t){return h.indexOf(t)>-1;});}).slice(0,8);
+res.innerHTML=R.length?R.map(function(x){var ext=x.u.charAt(0)!=='#';return '<a href="'+x.u+'"'+(ext?' target="_blank" rel="noopener"':'')+' role="option"><span>'+esc(x.n)+'<small>'+esc(x.s)+'</small></span>'+(x.p?'<em>'+x.p+'</em>':'')+'</a>';}).join(''):'<p>Nada encontrado. Tente "PMERJ", "Angra" ou "apostila".</p>';res.hidden=false;}
+inp.addEventListener('input',show);inp.addEventListener('focus',show);
+inp.addEventListener('keydown',function(e){if(e.key==='Escape'){res.hidden=true;inp.blur();}if(e.key==='Enter'){var a=res.querySelector('a');if(a){e.preventDefault();a.click();}}});
+document.addEventListener('click',function(e){if(!e.target.closest('.search'))res.hidden=true;});
+res.addEventListener('click',function(){res.hidden=true;});
 })();
 </script>
 </body>
