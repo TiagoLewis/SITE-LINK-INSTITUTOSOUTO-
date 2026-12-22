@@ -61,6 +61,9 @@
 .mtabs button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .mats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .mat{display:flex;flex-direction:column;gap:10px;padding:20px;border-radius:16px;background:var(--surface);border:1px solid var(--line);transition:transform .3s,border-color .3s}
+.mat-img{display:block;margin:-20px -20px 6px;aspect-ratio:16/9;overflow:hidden;border-radius:15px 15px 0 0;border-bottom:1px solid var(--line)}
+.mat-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.mat:hover .mat-img img{transform:scale(1.04)}
 .mat:hover{transform:translateY(-3px);border-color:#5a4a22}
 .mat-t{display:flex;justify-content:space-between;gap:8px;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
 .mat-t span:first-child{background-image:linear-gradient(to left,#f6dc92,#e2b553 45%,#b47a22);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
@@ -714,12 +717,13 @@ var MATS=[
 {g:'gm',t:'ap',tipo:'Apostila',c:'Maricá',nome:'Apostila GM Maricá · Direto ao Ponto',preco:'',url:H+'WSVcswSOGLxJFB4hk94C'},
 {g:'gm',t:'rt',tipo:'Resumo Tático',c:'Maricá',nome:'Resumo Tático GM Maricá',preco:'R$ 79,90',url:H+'8FRbPeBv1onS3s2uBFM9'}
 ];
+var MIMG={'PMERJ':'pmerj','Angra':'angra','São Gonçalo':'sg','Maricá':'marica'};
 var st={g:'todos',t:'todos'},box=document.getElementById('mats');
 function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function draw(){
 var L=MATS.filter(function(m){return (st.g==='todos'||m.g===st.g)&&(st.t==='todos'||m.t===st.t);});
 box.innerHTML=L.length?L.map(function(m){var hub=m.url.indexOf('pay.hubla')>-1;
-return '<article class="mat"><div class="mat-t"><span>'+m.tipo+'</span><span>'+m.c+'</span></div><b>'+esc(m.nome)+'</b>'+(m.preco?'<span class="mat-p">'+m.preco+'</span>':'<span class="mat-p q">Ver valor</span>')+'<a class="btn btn-gold" href="'+m.url+'" target="_blank" rel="noopener">'+(hub?'Comprar agora':'Ver e comprar')+' <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></article>';}).join(''):'<p class="mats-empty">Ainda não temos esse material para este concurso. Veja os outros tipos acima.</p>';}
+return '<article class="mat">'+(MIMG[m.c]?'<a class="mat-img" href="'+m.url+'" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/mat-'+MIMG[m.c]+'.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></a>':'')+'<div class="mat-t"><span>'+m.tipo+'</span><span>'+m.c+'</span></div><b>'+esc(m.nome)+'</b>'+(m.preco?'<span class="mat-p">'+m.preco+'</span>':'<span class="mat-p q">Ver valor</span>')+'<a class="btn btn-gold" href="'+m.url+'" target="_blank" rel="noopener">'+(hub?'Comprar agora':'Ver e comprar')+' <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></article>';}).join(''):'<p class="mats-empty">Ainda não temos esse material para este concurso. Veja os outros tipos acima.</p>';}
 document.querySelectorAll('#mtabs button').forEach(function(b){b.addEventListener('click',function(){st.t=b.dataset.t;document.querySelectorAll('#mtabs button').forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false');});draw();});});
 window.__matsGroup=function(g){st.g=g;draw();};
 draw();
