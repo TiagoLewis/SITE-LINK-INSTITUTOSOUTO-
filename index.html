@@ -169,28 +169,6 @@
     </div>
     <div class="pick-hint"><span><b>1</b>Filtre pelo tipo de concurso</span><span><b>2</b>Toque no seu concurso para entrar</span></div>
     <div class="pick" id="picker" aria-label="Escolha o seu concurso"></div>
-    <a class="feat feat-blue" id="featPmerj" href="https://preparatoriopmerj.institutosouto.com.br/" target="_blank" rel="noopener">
-      <div class="feat-img"><img src="img/pmerj-feat.webp?v=2" alt="Brasão da PMERJ sobre fundo azul" width="1100" height="909" loading="lazy" decoding="async"><span class="cbadge">Mais vendido</span></div>
-      <div class="feat-body">
-        <span class="kicker">O mais procurado do Instituto</span>
-        <h3>Preparatório <em>PMERJ.</em></h3>
-        <p>O curso que mais aprova no Instituto Souto: conteúdo completo do edital de Soldado, questões no estilo da banca, mentoria de estudos e acompanhamento até a farda.</p>
-        <ul class="feat-list"><li>Aulas de todas as matérias do edital</li><li>Banco de questões comentadas</li><li>Mentoria de estudos com o Prof. Ismael Souto</li></ul>
-        <div class="feat-price"><small>12x no cartão ou à vista</small><b>R$ 397</b></div>
-        <span class="btn btn-gold feat-cta">Quero minha vaga na PMERJ <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </div>
-    </a>
-    <a class="feat feat-angra" id="featAngra" href="https://angradosreis.institutosouto.com.br/" target="_blank" rel="noopener">
-      <div class="feat-img"><img src="img/angra-feat.webp" alt="Prof. Ismael Souto com o brasão da Guarda Civil Municipal de Angra dos Reis" width="1100" height="618" loading="lazy" decoding="async"><span class="cbadge new"><i class="cb-dot"></i>Edital publicado em 18/11</span></div>
-      <div class="feat-body">
-        <div class="ag-tags"><span class="ag-pill"><i class="cb-dot"></i>Edital publicado em 18/11 · Vendas abertas</span></div>
-        <h3>GCM <em>Angra dos Reis.</em></h3>
-        <p>O edital da Guarda Civil Municipal de Angra foi publicado em 18/11. Comece agora e chegue na prova na frente: preparatório completo, montado em cima do edital e do que a banca cobra.</p>
-        <ul class="feat-list"><li>Aulas de todas as matérias do edital</li><li>Legislação municipal e Estatuto das Guardas</li><li>Mentoria de estudos com o Prof. Ismael Souto</li></ul>
-        <div class="feat-price"><small>12x no cartão ou à vista</small><b>R$ 297</b></div>
-        <span class="btn btn-gold feat-cta">Garantir minha vaga <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </div>
-    </a>
     <div class="courses" id="courses"></div>
     <div class="all-courses"><a class="btn btn-line" href="https://institutosouto.com.br/link-uteis-3" target="_blank" rel="noopener">Ver todas as turmas <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
   </div>
@@ -463,12 +441,12 @@ laurel+body+
 }
 var U='https://institutosouto.com.br/',IMGB=U+'wp-content/webp-express/webp-images/uploads/2026/';
 var cursos=[
-{k:'pmerj',st:'Mais vendido',g:'pm',t1:'Preparatório',t2:'PMERJ',t3:'Soldado PMERJ 2027',tag:'Polícia Militar',badge:'Mais vendido',preco:'397',url:'https://preparatoriopmerj.institutosouto.com.br/',local:'img/pmerj-card.webp'},
+{k:'pmerj',st:'Mais vendido',g:'pm',t1:'Soldado',t2:'PMERJ',t3:'Soldado PMERJ 2027',tag:'Polícia Militar',badge:'Mais vendido',preco:'397',url:'https://preparatoriopmerj.institutosouto.com.br/',local:'img/pmerj-card.webp'},
+{k:'mar',st:'Edital confirmado',preco:'297',g:'gm',t1:'GM',t2:'Maricá',t3:'Preparatório Guarda Municipal',tag:'Guarda Municipal',url:'https://gmmarica.institutosouto.com.br/',img:IMGB+'09/ChatGPT-Image-Sep-8-2026-11_54_34-AM-1.png.webp'},
+{k:'angra',st:'Edital publicado',g:'gm',t1:'GM',t2:'Angra dos Reis',t3:'Preparatório Guarda Municipal',tag:'Guarda Municipal',preco:'297',url:'https://angradosreis.institutosouto.com.br/',local:'img/angra-card.webp',banner:true},
 {k:'cfo',st:'Oficial PMERJ',preco:'497',g:'pm',t1:'Mentoria',t2:'CFO PMERJ',t3:'Oficial da Polícia Militar',tag:'Polícia Militar',url:'https://pay.hubla.com.br/ofva3gX7NXOFaYF3FwJ8',local:'img/pmerj-card.webp'},
-{k:'angra',st:'Edital publicado',g:'gm',t1:'GCM',t2:'Angra dos Reis',t3:'Preparatório Guarda Municipal',tag:'Guarda Municipal',preco:'297',url:'https://angradosreis.institutosouto.com.br/',local:'img/angra-card.webp',banner:true},
 {k:'intang',st:'Reta final',preco:'297',g:'gm',t1:'Intensivão',t2:'GCM Angra',t3:'Reta final até a prova',tag:'Guarda Municipal',url:'https://intensivaoangra.institutosouto.com.br/',local:'img/angra-feat.webp'},
 {k:'sg',st:'Prova em 31/01',preco:'297',g:'gm',t1:'GM',t2:'São Gonçalo',t3:'Preparatório Guarda Municipal',tag:'Guarda Municipal',url:'https://gmsaogoncalo.institutosouto.com.br/',img:IMGB+'09/TJSP-1080-POR-1080-Oficial-de-justica.png.webp'},
-{k:'mar',st:'Edital confirmado',preco:'297',g:'gm',t1:'GM',t2:'Maricá',t3:'Preparatório Guarda Municipal',tag:'Guarda Municipal',url:'https://gmmarica.institutosouto.com.br/',img:IMGB+'09/ChatGPT-Image-Sep-8-2026-11_54_34-AM-1.png.webp'},
 {k:'qmd',st:'Banca contratada',preco:'297',g:'gm',t1:'GM',t2:'Queimados',t3:'Preparatório Guarda Municipal',tag:'Guarda Municipal',url:'https://gmqueimados.institutosouto.com.br/',img:IMGB+'09/ChatGPT-Image-Sep-4-2026-11_19_35-AM.png.webp'},
 {k:'pmes',st:'Edital publicado',preco:'',g:'pm',t1:'Soldado',t2:'PMES',t3:'Edital publicado',tag:'Polícia Militar',url:'https://preparatoriopmes.institutosouto.com.br/',img:IMGB+'05/BANNER-PMES-2-1.png.webp'},
 {k:'pmsp',st:'Edital publicado',preco:'297',g:'pm',t1:'Soldado',t2:'PMSP',t3:'Polícia Militar de São Paulo',tag:'Polícia Militar',url:'https://preparatoriopmesp.institutosouto.com.br/',img:IMGB+'05/BANNER-PMES-1.png.webp'},
@@ -484,12 +462,11 @@ var C=document.getElementById('courses');
 function thumbSrc(x){return x.local?x.local:x.img.replace(/\.png\.webp$/,'-768x368.png.webp');}
 function renderPicker(g){var P=document.getElementById('picker');if(!P)return;
 var L=cursos.filter(function(x){return x.k!=='mais'&&(g==='todos'||x.g===g);});
-P.innerHTML=L.map(function(x){var hot=(x.k==='pmerj'||x.k==='angra');
+P.innerHTML=L.map(function(x){var hot=(x.k==='pmerj'||x.k==='mar'||x.k==='angra');
 return '<a class="pk'+(hot?' hot':'')+'" href="'+x.url+'" target="_blank" rel="noopener"><span class="pk-th"><img src="'+thumbSrc(x)+'"'+(x.img?' data-alt="'+x.img+'" onerror="if(this.dataset.alt){this.src=this.dataset.alt;this.removeAttribute(\'data-alt\')}"':'')+' alt="" width="768" height="368" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="pk-b"><b>'+x.t1+' '+x.t2+'</b><small>'+x.tag+'</small>'+(x.preco?'<strong class="pk-price">R$ '+x.preco+' <i>12x ou à vista</i></strong>':'')+(x.st?'<em class="pk-st'+(hot?' on':'')+'">'+x.st+'</em>':'')+'</span><span class="pk-go">Entrar<svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>';}).join('');}
 (function(){var n={todos:0,gm:0,pm:0};cursos.forEach(function(x){if(x.k==='mais')return;n.todos++;n[x.g]++;});document.querySelectorAll('.tcount').forEach(function(e){e.textContent=n[e.dataset.c];});})();
 function renderCourses(g){
-var list=cursos.filter(function(x){return x.k!=='pmerj'&&x.k!=='angra'&&x.k!=='mais'&&(g==='todos'||x.g===g);});
-var F=document.getElementById('featPmerj');if(F)F.hidden=(g==='gm');var FA=document.getElementById('featAngra');if(FA)FA.hidden=(g==='pm');
+var list=cursos.filter(function(x){return x.k!=='mais'&&(g==='todos'||x.g===g);});
 renderPicker(g);
 C.innerHTML=list.map(function(x){return '<a class="course" href="'+x.url+'" target="_blank" rel="noopener">'+cover(x)+'<div class="meta"><div class="meta-l"><span><b>'+x.t1+' '+x.t2+'</b><small>'+x.tag+'</small></span></div><span class="meta-r">'+(x.preco?'<span class="meta-price"><small>12x ou à vista</small>R$ '+x.preco+'</span>':'')+'<span class="meta-go">Ver curso ↗︎</span></span></div></a>';}).join('');
 }
